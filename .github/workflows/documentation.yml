@@ -32,6 +32,6 @@ jobs:
         run: sudo chown -R "$(whoami)" .git/
 
       - name: Run Signed Commit Action
-        uses: ministryofjustice/modernisation-platform-github-actions/signed-commit@e871a076bef153a7d88291992f745cff81b54443 # v6.5.1
+        uses: ministryofjustice/modernisation-platform-github-actions/signed-commit@4ab6f739af9efd1dc427fe23d44c13d2ebfe7bff # v6.8.0
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
